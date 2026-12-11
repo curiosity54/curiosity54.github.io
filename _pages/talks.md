@@ -17,6 +17,7 @@ Talks available online
 
 
 **Organized**
+* [Summer School on ML for Molecular Simulations](https://www.simonsfoundation.org/events/machine-learning-for-molecular-simulations-summer-school/) (3-5 August 2027)
 * [SIMBIOCHEM](https://www.simbiochem.com/) (11 December 2026, NeurIPS workshop)
     - co-organized with Bruno Trentini, Emine Kucukbenli, Max Secor, Ole Winther, Runzhong Wang
 * [Beyond the Black Box: ML-Driven Discovery Across Scientific Disciplines](https://sites.google.com/mit.edu/ml-driven-discovery/home) (20-21 September 2025)
